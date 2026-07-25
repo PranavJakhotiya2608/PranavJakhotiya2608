@@ -47,13 +47,6 @@ Authorized by **DeepLearning.AI** and offered through **Coursera**
 * Worked on practical machine learning workflows and deployment concepts
 * Explored model optimization and real-world AI applications
 
-### 🔌 Hardware & Embedded Projects
-
-* Smart Home Automation System
-* IoT-Based Environmental Monitoring
-* Arduino Sensor Integration Projects
-* Embedded Systems Lab Mini Projects
-
 > More repositories and project documentation coming soon.
 
 ---
