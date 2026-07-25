@@ -69,16 +69,6 @@ Authorized by **DeepLearning.AI** and offered through **Coursera**
 
 ---
 
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=PranavJakhotiya2608&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
-
----
-
 ## 🌱 Currently Learning
 
 * Deep Learning
