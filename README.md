@@ -57,18 +57,6 @@ Authorized by **DeepLearning.AI** and offered through **Coursera**
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PranavJakhotiya2608&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranavJakhotiya2608&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-</div>
-
----
-
 ## 🌱 Currently Learning
 
 * Deep Learning
